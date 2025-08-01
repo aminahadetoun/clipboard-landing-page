@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+header {
+  background-image: url(/images/bg-header-mobile.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media screen and (min-width: 375px) {
+  header {
+    background-image: url(/images/bg-header-desktop.png);
+  }
+}
+
+body {
+  font-family: "Bai Jamjuree", sans-serif;
+}
